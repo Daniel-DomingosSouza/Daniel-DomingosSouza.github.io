@@ -168,11 +168,14 @@
   .maker .sub { color: #bdb6a8; }
   
   .collie { display: grid; grid-template-columns: 1fr 1.2fr; gap: 50px; align-items: center; }
-  .selo { width: 170px; height: 170px; background: var(--paper); border-radius: 50%; padding: 12px; transition: transform .8s; }
+  /* A logo só existe em 150 px no Instagram: não exibir maior que isso. */
+  .selo { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; transition: transform .8s; }
   .selo:hover { transform: rotate(20deg); }
   @keyframes spin { to { transform: rotate(360deg); } }
   .collie p { font-size: 19px; color: #d9d2c4; margin: 18px 0; }
   .collie b { color: var(--paper); }
+  .ig { display: inline-block; margin-top: 18px; font-family: var(--mono); font-size: 13px; letter-spacing: .5px; color: var(--paper); text-decoration: none; border-bottom: 1px solid var(--orange); }
+  .ig:hover { color: var(--orange); }
   .chips { display: flex; flex-wrap: wrap; gap: 8px; }
   .chip { border: 1px solid rgba(243, 237, 226, .4); border-radius: 4px; padding: 2px 10px; font-family: var(--mono); font-size: 12px; letter-spacing: .5px; }
   .table { position: relative; height: 520px; }
@@ -449,15 +452,16 @@
 
     <div class="collie">
       <div class="rv l">
-        <img class="selo" src="img/collie_selo.svg" alt="Selo da Collie Ateliê">
+        <img class="selo" src="img/collie_logo.jpg" alt="Logo da Collie Ateliê: um border collie em aquarela">
         <h3 style="font-size:40px; margin-top:20px">Collie Ateliê</h3>
-        <p>Minha loja de impressão 3D. Eu <b>modelo, fatio, imprimo, calculo o preço e vendo</b>. A oficina tem duas Bambu Lab, uma A1 e uma A1 mini.</p>
-        <div class="chips"><span class="chip">Bambu Studio</span><span class="chip">PLA</span><span class="chip">multicolor com AMS</span><span class="chip">catálogos e B2B</span></div>
+        <p>Minha loja de impressão 3D. Eu <b>modelo, fatio, imprimo, calculo o preço e vendo</b>. A oficina tem uma Bambu Lab A1 para filamento e uma Halot R6 para resina.</p>
+        <div class="chips"><span class="chip">Bambu Studio</span><span class="chip">Chitubox</span><span class="chip">PLA</span><span class="chip">resina</span><span class="chip">multicolor com AMS</span><span class="chip">catálogos e B2B</span></div>
+        <a class="ig" href="https://www.instagram.com/collie.atelie3d/" target="_blank" rel="noopener">@collie.atelie3d no Instagram →</a>
       </div>
       <div class="table rv r" aria-label="Fotos de peças impressas pela Collie Ateliê">
-        <figure class="polaroid drag" style="top:0; left:10px; transform:rotate(-2deg)"><span class="tape"></span><img src="img/collie_capuz_destaque.webp" alt="Gorro de Papai Noel impresso em 3D, vermelho e branco" loading="lazy"><figcaption>Gorro · PLA</figcaption></figure>
-        <figure class="polaroid drag" style="top:30px; right:0; transform:rotate(2deg)"><span class="tape"></span><img src="img/collie_bota_destaque.webp" alt="Botinhas de Papai Noel impressas em 3D" loading="lazy"><figcaption>Botas · PLA</figcaption></figure>
-        <figure class="polaroid drag" style="top:230px; left:110px; transform:rotate(-1deg)"><span class="tape"></span><img src="img/collie_bota_na_mao.webp" alt="Botinha impressa em 3D na palma da mão" loading="lazy"><figcaption>Enfeite de Natal</figcaption></figure>
+        <figure class="polaroid drag" style="top:0; left:10px; transform:rotate(-2deg)"><span class="tape"></span><img src="img/collie_figura.jpg" alt="Figura de um guerreiro barbudo impressa em 3D e pintada" loading="lazy"><figcaption>Figura personalizada</figcaption></figure>
+        <figure class="polaroid drag" style="top:30px; right:0; transform:rotate(2deg)"><span class="tape"></span><img src="img/collie_santa.jpg" alt="Imagem de Nossa Senhora impressa em 3D e pintada" loading="lazy"><figcaption>Nossa Senhora</figcaption></figure>
+        <figure class="polaroid drag" style="top:230px; left:110px; transform:rotate(-1deg)"><span class="tape"></span><img src="img/collie_rosa.jpg" alt="Peças cor-de-rosa impressas em 3D: um caixão e um coelho" loading="lazy"><figcaption>Peças coloridas</figcaption></figure>
       </div>
     </div>
 
